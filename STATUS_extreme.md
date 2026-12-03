@@ -1,9 +1,9 @@
 # Paper Options Trader: EXTREME profile
 
-**Account value: &#36;1,340,678.35**  |  Total P/L: &#36;+1,240,678.35 (+1240.68%)  |  Today: &#36;+0.00
+**Account value: &#36;1,340,054.86**  |  Total P/L: &#36;+1,240,054.86 (+1240.05%)  |  Today: &#36;-623.49
 
-Cash &#36;1,340,678.35 | Realized &#36;+1,240,678.35 | Closed trades 18 | Win rate 33%
-Last update: 2026-11-20 15:59 ET. The account only changes while the US market is open.
+Cash &#36;1,297,206.34 | Realized &#36;+1,240,678.35 | Closed trades 18 | Win rate 33%
+Last update: 2026-12-03 10:47 ET. The account only changes while the US market is open.
 
 Tickers: SPY, QQQ, GLD, USO, NVDA, TSLA, AMD. Risk per trade 40%, 2 strikes OTM, 0DTE allowed, can hold overnight.
 
@@ -11,10 +11,17 @@ _Real stock/ETF quotes (delayed). Option prices are modeled with Black-Scholes._
 
 ## Open positions
 
-None
+| Contract | Qty | Entry | Mark | P/L |
+|---|---|---|---|---|
+| QQQ 680C exp 12-04 | 100 | 0.33 | 0.33 | &#36;-33.08 |
+| TSLA 435C exp 12-04 | 100 | 1.81 | 1.79 | &#36;-179.33 |
+| AMD 490C exp 12-04 | 100 | 2.18 | 2.16 | &#36;-216.08 |
 
 ## Recent trades
 
+- 12-03 10:47 BUY 100 AMD 490C exp 12-04 @ 2.18
+- 12-03 10:47 BUY 100 TSLA 435C exp 12-04 @ 1.81
+- 12-03 10:47 BUY 100 QQQ 680C exp 12-04 @ 0.33
 - 11-13 15:27 SELL 100 AMD 590C @ 0.00 (stop loss) (**&#36;-31,071.95**)
 - 11-13 15:27 SELL 100 TSLA 410C @ 0.00 (stop loss) (**&#36;-8,965.32**)
 - 11-12 15:44 BUY 100 AMD 590C exp 11-13 @ 3.09
@@ -32,6 +39,3 @@ None
 - 11-06 14:55 SELL 100 AMD 405P @ 0.00 (stop loss) (**&#36;-18,869.46**)
 - 11-06 14:55 SELL 100 TSLA 335P @ 0.00 (stop loss) (**&#36;-10,983.88**)
 - 11-06 14:55 SELL 100 NVDA 177.5P @ 0.00 (stop loss) (**&#36;-3,208.24**)
-- 11-05 15:35 BUY 100 AMD 405P exp 11-06 @ 1.87
-- 11-05 15:35 BUY 100 TSLA 335P exp 11-06 @ 1.09
-- 11-05 15:35 BUY 100 NVDA 177.5P exp 11-06 @ 0.31

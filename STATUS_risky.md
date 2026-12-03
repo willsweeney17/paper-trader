@@ -1,9 +1,9 @@
 # Paper Options Trader: RISKY profile
 
-**Account value: &#36;287,198.90**  |  Total P/L: &#36;+187,198.90 (+187.20%)  |  Today: &#36;+0.00
+**Account value: &#36;286,641.60**  |  Total P/L: &#36;+186,641.60 (+186.64%)  |  Today: &#36;-557.30
 
-Cash &#36;287,198.90 | Realized &#36;+187,198.90 | Closed trades 23 | Win rate 26%
-Last update: 2026-11-20 15:59 ET. The account only changes while the US market is open.
+Cash &#36;243,911.57 | Realized &#36;+187,198.90 | Closed trades 23 | Win rate 26%
+Last update: 2026-12-03 10:47 ET. The account only changes while the US market is open.
 
 Tickers: SPY, QQQ, GLD, USO, NVDA, TSLA. Risk per trade 15%, 1 strikes OTM, 0DTE allowed, closes by 15:45 ET.
 
@@ -11,10 +11,15 @@ _Real stock/ETF quotes (delayed). Option prices are modeled with Black-Scholes._
 
 ## Open positions
 
-None
+| Contract | Qty | Entry | Mark | P/L |
+|---|---|---|---|---|
+| QQQ 675C exp 12-04 | 100 | 1.09 | 1.08 | &#36;-107.53 |
+| TSLA 430C exp 12-04 | 100 | 3.23 | 3.20 | &#36;-319.77 |
 
 ## Recent trades
 
+- 12-03 10:47 BUY 100 TSLA 430C exp 12-04 @ 3.23
+- 12-03 10:47 BUY 100 QQQ 675C exp 12-04 @ 1.09
 - 11-13 15:27 SELL 100 USO 147.5C @ 0.00 (stop loss) (**&#36;-5,691.09**)
 - 11-13 15:27 SELL 100 TSLA 395C @ 0.00 (stop loss) (**&#36;-47,613.89**)
 - 11-12 15:44 BUY 100 USO 147.5C exp 11-13 @ 0.56
@@ -33,5 +38,3 @@ None
 - 11-06 14:55 SELL 100 USO 150.0C @ 0.02 (stop loss) (**&#36;-4,360.02**)
 - 11-06 14:55 SELL 100 QQQ 645P @ 0.00 (stop loss) (**&#36;-7,068.25**)
 - 11-06 14:55 SELL 100 SPY 730P @ 0.00 (stop loss) (**&#36;-6,404.95**)
-- 11-05 15:35 BUY 100 NVDA 180.0P exp 11-06 @ 0.81
-- 11-05 15:35 BUY 100 USO 150.0C exp 11-06 @ 0.44
