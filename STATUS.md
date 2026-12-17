@@ -1,9 +1,9 @@
 # Paper Options Trader: BASE profile
 
-**Account value: &#36;158,600.79**  |  Total P/L: &#36;+58,600.79 (+58.60%)  |  Today: &#36;-1,554.57
+**Account value: &#36;158,176.58**  |  Total P/L: &#36;+58,176.58 (+58.18%)  |  Today: &#36;-424.22
 
-Cash &#36;158,600.79 | Realized &#36;+58,600.79 | Closed trades 32 | Win rate 38%
-Last update: 2026-12-04 16:27 ET. The account only changes while the US market is open.
+Cash &#36;129,405.03 | Realized &#36;+58,600.79 | Closed trades 32 | Win rate 38%
+Last update: 2026-12-17 13:18 ET. The account only changes while the US market is open.
 
 Tickers: SPY, QQQ, GLD, USO. Risk per trade 5%, 0 strikes OTM, no 0DTE, closes by 15:45 ET.
 
@@ -11,10 +11,19 @@ _Real stock/ETF quotes (delayed). Option prices are modeled with Black-Scholes._
 
 ## Open positions
 
-None
+| Contract | Qty | Entry | Mark | P/L |
+|---|---|---|---|---|
+| SPY 715C exp 12-18 | 19 | 3.97 | 3.93 | &#36;-74.68 |
+| QQQ 665C exp 12-18 | 25 | 3.13 | 3.09 | &#36;-77.36 |
+| GLD 340C exp 12-18 | 66 | 1.18 | 1.17 | &#36;-77.37 |
+| USO 137.5C exp 12-18 | 100 | 0.59 | 0.58 | &#36;-58.30 |
 
 ## Recent trades
 
+- 12-17 13:18 BUY 100 USO 137.5C exp 12-18 @ 0.59
+- 12-17 13:18 BUY 66 GLD 340C exp 12-18 @ 1.18
+- 12-17 13:18 BUY 25 QQQ 665C exp 12-18 @ 3.13
+- 12-17 13:18 BUY 19 SPY 715C exp 12-18 @ 3.97
 - 12-04 16:27 EXPIRED 78 GLD 345C @ 1.83  (**&#36;+6,220.66**)
 - 12-04 16:27 EXPIRED 29 QQQ 670C @ 0.00  (**&#36;-8,003.06**)
 - 12-03 10:47 BUY 78 GLD 345C exp 12-04 @ 1.03
@@ -31,7 +40,3 @@ None
 - 11-12 15:44 BUY 76 GLD 355P exp 11-13 @ 0.88
 - 11-12 15:44 SELL 35 GLD 365P @ 9.37 (take profit) (**&#36;+27,048.77**)
 - 11-12 15:44 SELL 11 QQQ 690C @ 1.81 (stop loss) (**&#36;-3,717.28**)
-- 11-12 15:44 SELL 14 SPY 760C @ 1.30 (stop loss) (**&#36;-3,614.42**)
-- 11-11 15:07 BUY 35 GLD 365P exp 11-13 @ 1.63
-- 11-11 15:07 BUY 11 QQQ 690C exp 11-13 @ 5.18
-- 11-11 15:07 BUY 14 SPY 760C exp 11-13 @ 3.87

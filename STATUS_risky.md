@@ -1,9 +1,9 @@
 # Paper Options Trader: RISKY profile
 
-**Account value: &#36;243,911.57**  |  Total P/L: &#36;+143,911.57 (+143.91%)  |  Today: &#36;-42,730.02
+**Account value: &#36;242,992.36**  |  Total P/L: &#36;+142,992.36 (+142.99%)  |  Today: &#36;-919.22
 
-Cash &#36;243,911.57 | Realized &#36;+143,911.57 | Closed trades 25 | Win rate 24%
-Last update: 2026-12-04 16:27 ET. The account only changes while the US market is open.
+Cash &#36;177,070.74 | Realized &#36;+143,911.57 | Closed trades 25 | Win rate 24%
+Last update: 2026-12-17 13:18 ET. The account only changes while the US market is open.
 
 Tickers: SPY, QQQ, GLD, USO, NVDA, TSLA. Risk per trade 15%, 1 strikes OTM, 0DTE allowed, closes by 15:45 ET.
 
@@ -11,10 +11,19 @@ _Real stock/ETF quotes (delayed). Option prices are modeled with Black-Scholes._
 
 ## Open positions
 
-None
+| Contract | Qty | Entry | Mark | P/L |
+|---|---|---|---|---|
+| SPY 720C exp 12-18 | 100 | 1.47 | 1.46 | &#36;-145.65 |
+| QQQ 670C exp 12-18 | 100 | 1.23 | 1.22 | &#36;-121.97 |
+| NVDA 140.0C exp 12-18 | 100 | 0.58 | 0.58 | &#36;-57.88 |
+| TSLA 380C exp 12-18 | 100 | 3.37 | 3.34 | &#36;-333.72 |
 
 ## Recent trades
 
+- 12-17 13:18 BUY 100 TSLA 380C exp 12-18 @ 3.37
+- 12-17 13:18 BUY 100 NVDA 140.0C exp 12-18 @ 0.58
+- 12-17 13:18 BUY 100 QQQ 670C exp 12-18 @ 1.23
+- 12-17 13:18 BUY 100 SPY 720C exp 12-18 @ 1.47
 - 12-04 16:27 EXPIRED 100 TSLA 430C @ 0.00  (**&#36;-32,362.19**)
 - 12-04 16:27 EXPIRED 100 QQQ 675C @ 0.00  (**&#36;-10,925.13**)
 - 12-03 10:47 BUY 100 TSLA 430C exp 12-04 @ 3.23
@@ -31,7 +40,3 @@ None
 - 11-11 15:07 BUY 100 SPY 765C exp 11-13 @ 1.81
 - 11-11 15:07 SELL 100 NVDA 165.0P @ 0.15 (stop loss) (**&#36;-14,616.50**)
 - 11-11 15:07 SELL 100 GLD 365P @ 1.60 (take profit) (**&#36;+11,221.65**)
-- 11-10 15:24 BUY 100 NVDA 165.0P exp 11-13 @ 1.60
-- 11-10 15:24 BUY 100 GLD 365P exp 11-13 @ 0.46
-- 11-06 14:55 SELL 100 NVDA 180.0P @ 0.00 (stop loss) (**&#36;-8,229.11**)
-- 11-06 14:55 SELL 100 USO 150.0C @ 0.02 (stop loss) (**&#36;-4,360.02**)

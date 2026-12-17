@@ -1,9 +1,9 @@
 # Paper Options Trader: EXTREME profile
 
-**Account value: &#36;1,297,206.34**  |  Total P/L: &#36;+1,197,206.34 (+1197.21%)  |  Today: &#36;-42,848.52
+**Account value: &#36;1,296,764.25**  |  Total P/L: &#36;+1,196,764.25 (+1196.76%)  |  Today: &#36;-442.10
 
-Cash &#36;1,297,206.34 | Realized &#36;+1,197,206.34 | Closed trades 21 | Win rate 29%
-Last update: 2026-12-04 16:27 ET. The account only changes while the US market is open.
+Cash &#36;1,272,054.46 | Realized &#36;+1,197,206.34 | Closed trades 21 | Win rate 29%
+Last update: 2026-12-17 13:18 ET. The account only changes while the US market is open.
 
 Tickers: SPY, QQQ, GLD, USO, NVDA, TSLA, AMD. Risk per trade 40%, 2 strikes OTM, 0DTE allowed, can hold overnight.
 
@@ -11,10 +11,17 @@ _Real stock/ETF quotes (delayed). Option prices are modeled with Black-Scholes._
 
 ## Open positions
 
-None
+| Contract | Qty | Entry | Mark | P/L |
+|---|---|---|---|---|
+| SPY 725C exp 12-18 | 100 | 0.37 | 0.37 | &#36;-36.74 |
+| QQQ 675C exp 12-18 | 100 | 0.37 | 0.37 | &#36;-36.68 |
+| TSLA 385C exp 12-18 | 100 | 1.75 | 1.74 | &#36;-173.67 |
 
 ## Recent trades
 
+- 12-17 13:18 BUY 100 TSLA 385C exp 12-18 @ 1.75
+- 12-17 13:18 BUY 100 QQQ 675C exp 12-18 @ 0.37
+- 12-17 13:18 BUY 100 SPY 725C exp 12-18 @ 0.37
 - 12-04 16:27 EXPIRED 100 AMD 490C @ 0.00  (**&#36;-21,888.66**)
 - 12-04 16:27 EXPIRED 100 TSLA 435C @ 0.00  (**&#36;-18,177.10**)
 - 12-04 16:27 EXPIRED 100 QQQ 680C @ 0.00  (**&#36;-3,406.24**)
@@ -32,6 +39,3 @@ None
 - 11-11 15:07 BUY 100 QQQ 700C exp 11-13 @ 1.38
 - 11-11 15:07 BUY 100 SPY 770C exp 11-13 @ 0.70
 - 11-11 15:07 SELL 100 AMD 525C @ 31.38 (take profit) (**&#36;+242,539.49**)
-- 11-11 15:07 SELL 100 NVDA 162.5P @ 0.06 (stop loss) (**&#36;-8,731.90**)
-- 11-10 15:24 BUY 100 AMD 525C exp 11-13 @ 7.11
-- 11-10 15:24 BUY 100 NVDA 162.5P exp 11-13 @ 0.92
