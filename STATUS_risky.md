@@ -1,9 +1,9 @@
 # Paper Options Trader: RISKY profile
 
-**Account value: &#36;242,992.36**  |  Total P/L: &#36;+142,992.36 (+142.99%)  |  Today: &#36;-919.22
+**Account value: &#36;392,340.75**  |  Total P/L: &#36;+292,340.75 (+292.34%)  |  Today: &#36;+149,348.39
 
-Cash &#36;177,070.74 | Realized &#36;+143,911.57 | Closed trades 25 | Win rate 24%
-Last update: 2026-12-17 13:18 ET. The account only changes while the US market is open.
+Cash &#36;392,340.75 | Realized &#36;+292,340.75 | Closed trades 29 | Win rate 31%
+Last update: 2026-12-18 13:02 ET. The account only changes while the US market is open.
 
 Tickers: SPY, QQQ, GLD, USO, NVDA, TSLA. Risk per trade 15%, 1 strikes OTM, 0DTE allowed, closes by 15:45 ET.
 
@@ -11,15 +11,14 @@ _Real stock/ETF quotes (delayed). Option prices are modeled with Black-Scholes._
 
 ## Open positions
 
-| Contract | Qty | Entry | Mark | P/L |
-|---|---|---|---|---|
-| SPY 720C exp 12-18 | 100 | 1.47 | 1.46 | &#36;-145.65 |
-| QQQ 670C exp 12-18 | 100 | 1.23 | 1.22 | &#36;-121.97 |
-| NVDA 140.0C exp 12-18 | 100 | 0.58 | 0.58 | &#36;-57.88 |
-| TSLA 380C exp 12-18 | 100 | 3.37 | 3.34 | &#36;-333.72 |
+None
 
 ## Recent trades
 
+- 12-18 13:02 SELL 100 TSLA 380C @ 10.38 (take profit) (**&#36;+69,917.04**)
+- 12-18 13:02 SELL 100 NVDA 140.0C @ 0.17 (stop loss) (**&#36;-4,268.49**)
+- 12-18 13:02 SELL 100 QQQ 670C @ 5.02 (take profit) (**&#36;+37,703.28**)
+- 12-18 13:02 SELL 100 SPY 720C @ 5.99 (take profit) (**&#36;+45,077.35**)
 - 12-17 13:18 BUY 100 TSLA 380C exp 12-18 @ 3.37
 - 12-17 13:18 BUY 100 NVDA 140.0C exp 12-18 @ 0.58
 - 12-17 13:18 BUY 100 QQQ 670C exp 12-18 @ 1.23
@@ -36,7 +35,3 @@ _Real stock/ETF quotes (delayed). Option prices are modeled with Black-Scholes._
 - 11-12 15:44 SELL 100 SPY 765C @ 0.32 (stop loss) (**&#36;-15,045.66**)
 - 11-11 15:07 BUY 100 TSLA 395C exp 11-13 @ 4.75
 - 11-11 15:07 BUY 100 NVDA 177.5C exp 11-13 @ 1.58
-- 11-11 15:07 BUY 100 QQQ 695C exp 11-13 @ 2.85
-- 11-11 15:07 BUY 100 SPY 765C exp 11-13 @ 1.81
-- 11-11 15:07 SELL 100 NVDA 165.0P @ 0.15 (stop loss) (**&#36;-14,616.50**)
-- 11-11 15:07 SELL 100 GLD 365P @ 1.60 (take profit) (**&#36;+11,221.65**)

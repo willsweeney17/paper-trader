@@ -1,9 +1,9 @@
 # Paper Options Trader: BASE profile
 
-**Account value: &#36;158,176.58**  |  Total P/L: &#36;+58,176.58 (+58.18%)  |  Today: &#36;-424.22
+**Account value: &#36;176,180.55**  |  Total P/L: &#36;+76,180.55 (+76.18%)  |  Today: &#36;+18,003.97
 
-Cash &#36;129,405.03 | Realized &#36;+58,600.79 | Closed trades 32 | Win rate 38%
-Last update: 2026-12-17 13:18 ET. The account only changes while the US market is open.
+Cash &#36;151,179.29 | Realized &#36;+76,466.96 | Closed trades 36 | Win rate 39%
+Last update: 2026-12-18 13:02 ET. The account only changes while the US market is open.
 
 Tickers: SPY, QQQ, GLD, USO. Risk per trade 5%, 0 strikes OTM, no 0DTE, closes by 15:45 ET.
 
@@ -13,13 +13,19 @@ _Real stock/ETF quotes (delayed). Option prices are modeled with Black-Scholes._
 
 | Contract | Qty | Entry | Mark | P/L |
 |---|---|---|---|---|
-| SPY 715C exp 12-18 | 19 | 3.97 | 3.93 | &#36;-74.68 |
-| QQQ 665C exp 12-18 | 25 | 3.13 | 3.09 | &#36;-77.36 |
-| GLD 340C exp 12-18 | 66 | 1.18 | 1.17 | &#36;-77.37 |
-| USO 137.5C exp 12-18 | 100 | 0.59 | 0.58 | &#36;-58.30 |
+| SPY 725C exp 12-25 | 11 | 7.41 | 7.34 | &#36;-80.73 |
+| QQQ 675C exp 12-25 | 10 | 8.29 | 8.21 | &#36;-82.12 |
+| USO 137.5C exp 12-25 | 35 | 2.52 | 2.49 | &#36;-87.16 |
 
 ## Recent trades
 
+- 12-18 13:02 BUY 35 USO 137.5C exp 12-25 @ 2.52
+- 12-18 13:02 BUY 10 QQQ 675C exp 12-25 @ 8.29
+- 12-18 13:02 BUY 11 SPY 725C exp 12-25 @ 7.41
+- 12-18 13:02 SELL 100 USO 137.5C @ 0.16 (stop loss) (**&#36;-4,456.24**)
+- 12-18 13:02 SELL 66 GLD 340C @ 0.00 (stop loss) (**&#36;-7,900.48**)
+- 12-18 13:02 SELL 25 QQQ 665C @ 9.94 (take profit) (**&#36;+17,003.79**)
+- 12-18 13:02 SELL 19 SPY 715C @ 10.94 (take profit) (**&#36;+13,219.10**)
 - 12-17 13:18 BUY 100 USO 137.5C exp 12-18 @ 0.59
 - 12-17 13:18 BUY 66 GLD 340C exp 12-18 @ 1.18
 - 12-17 13:18 BUY 25 QQQ 665C exp 12-18 @ 3.13
@@ -33,10 +39,3 @@ _Real stock/ETF quotes (delayed). Option prices are modeled with Black-Scholes._
 - 11-18 16:18 SELL 8 SPY 755P @ 24.25 (end of day) (**&#36;+13,552.38**)
 - 11-13 15:27 BUY 24 USO 145.0P exp 11-20 @ 2.57
 - 11-13 15:27 BUY 7 QQQ 680P exp 11-20 @ 8.03
-- 11-13 15:27 BUY 8 SPY 755P exp 11-20 @ 7.30
-- 11-13 15:27 SELL 37 USO 145.0C @ 0.45 (stop loss) (**&#36;-4,993.05**)
-- 11-13 15:27 SELL 76 GLD 355P @ 0.08 (stop loss) (**&#36;-6,209.64**)
-- 11-12 15:44 BUY 37 USO 145.0C exp 11-13 @ 1.79
-- 11-12 15:44 BUY 76 GLD 355P exp 11-13 @ 0.88
-- 11-12 15:44 SELL 35 GLD 365P @ 9.37 (take profit) (**&#36;+27,048.77**)
-- 11-12 15:44 SELL 11 QQQ 690C @ 1.81 (stop loss) (**&#36;-3,717.28**)
