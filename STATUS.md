@@ -1,9 +1,9 @@
 # Paper Options Trader: BASE profile
 
-**Account value: &#36;177,922.86**  |  Total P/L: &#36;+77,922.86 (+77.92%)  |  Today: &#36;+1,742.31
+**Account value: &#36;158,149.30**  |  Total P/L: &#36;+58,149.30 (+58.15%)  |  Today: &#36;-19,773.56
 
-Cash &#36;152,396.63 | Realized &#36;+78,235.32 | Closed trades 39 | Win rate 38%
-Last update: 2026-12-22 14:52 ET. The account only changes while the US market is open.
+Cash &#36;150,519.56 | Realized &#36;+58,245.10 | Closed trades 42 | Win rate 36%
+Last update: 2026-12-23 14:31 ET. The account only changes while the US market is open.
 
 Tickers: SPY, QQQ, GLD, USO. Risk per trade 5%, 0 strikes OTM, no 0DTE, closes by 15:45 ET.
 
@@ -13,12 +13,14 @@ _Real stock/ETF quotes (delayed). Option prices are modeled with Black-Scholes._
 
 | Contract | Qty | Entry | Mark | P/L |
 |---|---|---|---|---|
-| SPY 725P exp 12-25 | 28 | 3.08 | 3.05 | &#36;-85.45 |
-| QQQ 670P exp 12-25 | 13 | 6.38 | 6.32 | &#36;-82.17 |
-| USO 142.5C exp 12-25 | 47 | 1.88 | 1.86 | &#36;-87.65 |
+| SPY 735C exp 12-25 | 30 | 2.57 | 2.54 | &#36;-76.30 |
 
 ## Recent trades
 
+- 12-23 14:31 BUY 30 SPY 735C exp 12-25 @ 2.57
+- 12-23 14:31 SELL 47 USO 142.5C @ 0.13 (stop loss) (**&#36;-8,310.18**)
+- 12-23 14:31 SELL 13 QQQ 670P @ 2.18 (stop loss) (**&#36;-5,479.36**)
+- 12-23 14:31 SELL 28 SPY 725P @ 0.88 (stop loss) (**&#36;-6,200.68**)
 - 12-22 14:52 BUY 47 USO 142.5C exp 12-25 @ 1.88
 - 12-22 14:52 BUY 13 QQQ 670P exp 12-25 @ 6.38
 - 12-22 14:52 BUY 28 SPY 725P exp 12-25 @ 3.08
@@ -35,7 +37,3 @@ _Real stock/ETF quotes (delayed). Option prices are modeled with Black-Scholes._
 - 12-17 13:18 BUY 100 USO 137.5C exp 12-18 @ 0.59
 - 12-17 13:18 BUY 66 GLD 340C exp 12-18 @ 1.18
 - 12-17 13:18 BUY 25 QQQ 665C exp 12-18 @ 3.13
-- 12-17 13:18 BUY 19 SPY 715C exp 12-18 @ 3.97
-- 12-04 16:27 EXPIRED 78 GLD 345C @ 1.83  (**&#36;+6,220.66**)
-- 12-04 16:27 EXPIRED 29 QQQ 670C @ 0.00  (**&#36;-8,003.06**)
-- 12-03 10:47 BUY 78 GLD 345C exp 12-04 @ 1.03
