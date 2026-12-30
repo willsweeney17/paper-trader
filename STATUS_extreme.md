@@ -1,9 +1,9 @@
 # Paper Options Trader: EXTREME profile
 
-**Account value: &#36;1,294,244.08**  |  Total P/L: &#36;+1,194,244.08 (+1194.24%)  |  Today: &#36;-30,986.73
+**Account value: &#36;1,336,409.08**  |  Total P/L: &#36;+1,236,409.08 (+1236.41%)  |  Today: &#36;+42,165.00
 
-Cash &#36;1,263,865.11 | Realized &#36;+1,194,742.87 | Closed trades 29 | Win rate 31%
-Last update: 2026-12-29 15:42 ET. The account only changes while the US market is open.
+Cash &#36;1,258,990.29 | Realized &#36;+1,209,791.04 | Closed trades 30 | Win rate 33%
+Last update: 2026-12-30 15:09 ET. The account only changes while the US market is open.
 
 Tickers: SPY, QQQ, GLD, USO, NVDA, TSLA, AMD. Risk per trade 40%, 2 strikes OTM, 0DTE allowed, can hold overnight.
 
@@ -13,12 +13,14 @@ _Real stock/ETF quotes (delayed). Option prices are modeled with Black-Scholes._
 
 | Contract | Qty | Entry | Mark | P/L |
 |---|---|---|---|---|
-| SPY 725P exp 01-01 | 100 | 0.75 | 0.74 | &#36;-73.96 |
-| QQQ 665P exp 01-01 | 100 | 1.58 | 1.56 | &#36;-156.26 |
-| NVDA 135.0P exp 01-01 | 100 | 0.74 | 0.74 | &#36;-73.57 |
+| QQQ 665P exp 01-01 | 100 | 1.58 | 3.38 | &#36;+18,012.24 |
+| NVDA 135.0P exp 01-01 | 100 | 0.74 | 1.65 | &#36;+9,072.02 |
+| TSLA 375P exp 01-01 | 100 | 2.74 | 2.71 | &#36;-271.21 |
 
 ## Recent trades
 
+- 12-30 15:09 BUY 100 TSLA 375P exp 01-01 @ 2.74
+- 12-30 15:09 SELL 100 SPY 725P @ 2.26 (take profit) (**&#36;+15,048.17**)
 - 12-29 15:42 BUY 100 NVDA 135.0P exp 01-01 @ 0.74
 - 12-29 15:42 BUY 100 QQQ 665P exp 01-01 @ 1.58
 - 12-29 15:42 BUY 100 SPY 725P exp 01-01 @ 0.75
@@ -37,5 +39,3 @@ _Real stock/ETF quotes (delayed). Option prices are modeled with Black-Scholes._
 - 12-18 13:02 SELL 100 SPY 725C @ 1.46 (take profit) (**&#36;+10,789.48**)
 - 12-17 13:18 BUY 100 TSLA 385C exp 12-18 @ 1.75
 - 12-17 13:18 BUY 100 QQQ 675C exp 12-18 @ 0.37
-- 12-17 13:18 BUY 100 SPY 725C exp 12-18 @ 0.37
-- 12-04 16:27 EXPIRED 100 AMD 490C @ 0.00  (**&#36;-21,888.66**)
