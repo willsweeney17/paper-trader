@@ -1,9 +1,9 @@
 # Paper Options Trader: RISKY profile
 
-**Account value: &#36;360,005.11**  |  Total P/L: &#36;+260,005.11 (+260.01%)  |  Today: &#36;+74,352.74
+**Account value: &#36;353,043.54**  |  Total P/L: &#36;+253,043.54 (+253.04%)  |  Today: &#36;-6,961.56
 
-Cash &#36;320,385.03 | Realized &#36;+260,661.31 | Closed trades 39 | Win rate 36%
-Last update: 2026-12-30 15:09 ET. The account only changes while the US market is open.
+Cash &#36;292,358.26 | Realized &#36;+250,783.59 | Closed trades 41 | Win rate 34%
+Last update: 2026-12-31 15:28 ET. The account only changes while the US market is open.
 
 Tickers: SPY, QQQ, GLD, USO, NVDA, TSLA. Risk per trade 15%, 1 strikes OTM, 0DTE allowed, closes by 15:45 ET.
 
@@ -13,13 +13,17 @@ _Real stock/ETF quotes (delayed). Option prices are modeled with Black-Scholes._
 
 | Contract | Qty | Entry | Mark | P/L |
 |---|---|---|---|---|
-| SPY 720P exp 01-01 | 100 | 0.90 | 0.89 | &#36;-88.86 |
-| QQQ 660P exp 01-01 | 100 | 1.65 | 1.64 | &#36;-163.73 |
-| USO 127.5P exp 01-01 | 100 | 0.67 | 0.66 | &#36;-66.45 |
-| NVDA 132.5P exp 01-01 | 100 | 0.78 | 0.77 | &#36;-77.15 |
+| SPY 720P exp 01-01 | 100 | 0.90 | 1.10 | &#36;+2,044.85 |
+| QQQ 660P exp 01-01 | 100 | 1.65 | 1.73 | &#36;+798.40 |
+| NVDA 132.5P exp 01-01 | 100 | 0.50 | 0.49 | &#36;-49.35 |
+| TSLA 395C exp 01-01 | 100 | 2.77 | 2.74 | &#36;-273.95 |
 
 ## Recent trades
 
+- 12-31 15:28 BUY 100 TSLA 395C exp 01-01 @ 2.77
+- 12-31 15:28 BUY 100 NVDA 132.5P exp 01-01 @ 0.50
+- 12-31 15:28 SELL 100 NVDA 132.5P @ 0.49 (stop loss) (**&#36;-3,036.83**)
+- 12-31 15:28 SELL 100 USO 127.5P @ 0.00 (stop loss) (**&#36;-6,840.88**)
 - 12-30 15:09 BUY 100 NVDA 132.5P exp 01-01 @ 0.78
 - 12-30 15:09 BUY 100 USO 127.5P exp 01-01 @ 0.67
 - 12-30 15:09 BUY 100 QQQ 660P exp 01-01 @ 1.65
@@ -36,7 +40,3 @@ _Real stock/ETF quotes (delayed). Option prices are modeled with Black-Scholes._
 - 12-29 15:42 EXPIRED 100 SPY 740C @ 0.00  (**&#36;-10,642.06**)
 - 12-29 15:42 EXPIRED 89 TSLA 395C @ 0.00  (**&#36;-58,623.78**)
 - 12-23 14:31 BUY 100 USO 135.0P exp 12-25 @ 0.57
-- 12-23 14:31 BUY 100 SPY 740C exp 12-25 @ 1.06
-- 12-23 14:31 SELL 100 USO 145.0C @ 0.03 (stop loss) (**&#36;-8,730.24**)
-- 12-23 14:31 SELL 100 QQQ 665P @ 0.97 (stop loss) (**&#36;-29,223.00**)
-- 12-23 14:31 SELL 100 SPY 720P @ 0.27 (stop loss) (**&#36;-12,157.36**)
